@@ -1,0 +1,11 @@
+version: '3'
+services:
+  pfe2026-frontend:
+    build:
+      context: .
+    ports:
+      - "3304:3000"
+    restart: always
+    env_file:
+      - .env.local
+      - .env

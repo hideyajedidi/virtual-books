@@ -1,0 +1,10 @@
+version: '3'
+services:
+  pfe2026-backend:
+    build:
+      context: .
+    ports:
+      - "3600:3001"
+    restart: always
+    env_file:
+      - .env

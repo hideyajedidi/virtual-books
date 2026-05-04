@@ -1,0 +1,24 @@
+
+--- 2026-04-30T16:56:10.242Z ---
+Lang: ar
+Ref: ﻳَﻮْﻡَ ٱﻟْﻌَﻮْﺩَﺓِ ٱﻟْﻤَﺪْﺭَﺳِﻴﱠﺔِ ﺃَﻓَﺎﻗَﺖْ ﻳَﺎﺳَـﻤِﻴﻦُ ﺑَﺎﻛِﺮًﺍ ﻭَﻗَﺼَﺪَﺕْ ٱﻟْﻤَﺪْﺭَﺳَﺔَ.
+RefTokens: يوم|العوده|المدرسي|ه|افاقت|ياسمين|باكرا|وقصدت|المدرسه
+Spoken: يوم العودة المدرسية افاقت جسمين وباكرا وقفضة المدرسة
+SpkTokens: يوم|العوده|المدرسيه|افاقت|جسمين|وباكرا|وقفضه|المدرسه
+Score: 78%
+
+--- 2026-04-30T16:57:39.007Z ---
+Lang: fr
+Ref: Je lis des mots avec A : un arbre, un jardin, Lina, Elyssa.
+RefTokens: je|lis|des|mots|avec|a|un|arbre|un|jardin|lina|elyssa
+Spoken: Je lui dis moi avec unży Il elle était sinking
+SpkTokens: je|lui|dis|moi|avec|unży|il|elle|était|sinking
+Score: 52%
+
+--- 2026-04-30T16:58:36.249Z ---
+Lang: fr
+Ref: Je lis des mots avec A : un arbre, un jardin, Lina, Elyssa.
+RefTokens: je|lis|des|mots|avec|a|un|arbre|un|jardin|lina|elyssa
+Spoken: Je lis des mots avec A, un arbre en jardin, lina et Lisa.
+SpkTokens: je|lis|des|mots|avec|a|un|arbre|en|jardin|lina|et|lisa
+Score: 96%

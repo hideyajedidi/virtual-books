@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (contains credentials)
+.env
+.env.*
+
+# Uploads and generated audio
+uploads/
+*.mp3
+
+# Database scripts / one-off files
+check_units.sql
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

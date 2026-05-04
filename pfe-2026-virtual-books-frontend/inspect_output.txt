@@ -1,0 +1,52 @@
+Total paragraphs: 1282
+Printing first 50 paragraphs with their styles:
+[0] Heading 2 | Has Image: False | Length: 6 | Text: Page 4
+[1] normal | Has Image: False | Length: 8 | Text: أَحْضِرُ
+[2] normal | Has Image: False | Length: 21 | Text: أُلَمِّـئُ الصُّوَرَ.
+[3] normal | Has Image: False | Length: 59 | Text: أُحَدِّدُ مَجْمُوعَةَ الْحَيَوَانَاتِ وَأُرْمِزُ إِلَيْهَا.
+[4] normal | Has Image: False | Length: 92 | Text: أُحَدِّدُ مَجْمُوعَةَ الْحَيَوَانَاتِ الَّتِي لَهَا أَرْبَعُ قَوَائِمَ وَأُرْمِزُ إِلَيْهَا.
+[5] normal | Has Image: False | Length: 12 | Text: أَخْتَارُهَا
+[6] normal | Has Image: False | Length: 45 | Text: أُصَنِّفُ الْحَيَوَانَاتِ حَسَبَ خَاصِّيَّةٍ.
+[7] normal | Has Image: False | Length: 58 | Text: أُرْمِزُ إِلَى كُلِّ مَجْمُوعَةٍ جُزْئِيَّةٍ تُكَوِّنُهَا.
+[8] normal | Has Image: False | Length: 56 | Text: أَكْتُبُ عَدَدَ عَنَاصِرِ كُلِّ مَجْمُوعَةٍ جُزْئِيَّةٍ.
+[9] normal | Has Image: False | Length: 11 | Text: أَتَدَرَّبُ
+[10] normal | Has Image: False | Length: 56 | Text: الْمَجْمُوعَاتُ وَمَكُونَاتُهَا وَالْعَلَاقَةُ بَيْنَهَا
+[11] normal | Has Image: False | Length: 3 | Text: ط ف
+[12] normal | Has Image: False | Length: 21 | Text: أُلَمِّـئُ الرَّسْمَ.
+[13] normal | Has Image: False | Length: 44 | Text: أَكْتُبُ عَدَدَ عَنَاصِرِ كُلِّ مَجْمُوعَةٍ.
+[14] normal | Has Image: False | Length: 39 | Text: أُكَوِّنُ اتِّحَادَ الْمَجْمُوعَتَيْنِ.
+[15] normal | Has Image: False | Length: 8 | Text: أُوظِّفُ
+[16] normal | Has Image: False | Length: 15 | Text: الْمَجْمُوعَاتُ
+[17] normal | Has Image: False | Length: 73 | Text: (ط) مَجْمُوعَةُ الطُّيُورِ تَنْتَمِي إِلَى (ف) مَجْمُوعَةُ الْفَرَاشَاتِ.
+[18] normal | Has Image: False | Length: 93 | Text: اتِّحَادُ الْمَجْمُوعَتَيْنِ (ط) و(ف) الْبَطَّةُ وَالْفَرَاشَةُ وَالنَّمْلَةُ وَالدَّجَاجَةُ.
+[19] normal | Has Image: False | Length: 0 | Text: 
+[20] Heading 2 | Has Image: False | Length: 6 | Text: Page 5
+[21] normal | Has Image: False | Length: 55 | Text: أُلَمِّـئُ مَا يَلِي ثُمَّ أَتْمِثِّلُ الْمَجْمُوعَاتِ.
+[22] normal | Has Image: False | Length: 44 | Text: أَكْتُبُ عَدَدَ عَنَاصِرِ كُلِّ مَجْمُوعَةٍ.
+[23] normal | Has Image: False | Length: 7 | Text: أُقِيمُ
+[24] normal | Has Image: False | Length: 57 | Text: أُلَمِّـئُ الْوَضْعِيَّةَ وَأُكَمِّلُهَا بِمَا يُنَاسِبُ.
+[25] normal | Has Image: False | Length: 63 | Text: أُكَوِّنُ اتِّحَادَ مَجْمُوعَاتِ الْأَشْكَالِ الْهَنْدَسِيَّةِ.
+[26] normal | Has Image: False | Length: 0 | Text: 
+[27] Heading 2 | Has Image: False | Length: 6 | Text: Page 6
+[28] normal | Has Image: False | Length: 99 | Text: (خ) مَجْمُوعَةُ الْأَشْكَالِ الْخَضْرَاءِ (ح) مَجْمُوعَةُ الْأَشْكَالِ الْحَمْرَاءِ تَنْتَمِي إِلَى
+[29] normal | Has Image: False | Length: 7 | Text: x x x x
+[30] normal | Has Image: False | Length: 55 | Text: 3. أَضَعُ الْعَلَامَةَ x فِي الْخَانَةِ الْمُنَاسِبَةِ.
+[31] normal | Has Image: False | Length: 33 | Text: أُمَثِّلُ مَجْمُوعَةً فِي أُخْرَى
+[32] normal | Has Image: False | Length: 5 | Text: ص أ م
+[33] normal | Has Image: False | Length: 10 | Text: أَكْتَشِفُ
+[34] normal | Has Image: False | Length: 116 | Text: مَجْمُوعَةُ الْفَرَاشَاتِ الزَّرْقَاءِ هِيَ مَجْمُوعَةٌ مُمَثَّلَةٌ فِي مَجْمُوعَةِ الْفَرَاشَاتِ ..................
+[35] normal | Has Image: False | Length: 38 | Text: أُكَمِّلُ الْفَرَغَاتِ بِمَا يُنَاسِبُ
+[36] normal | Has Image: False | Length: 35 | Text: أُكَوِّنُ مَجْمُوعَةَ الْأَلْوَانِ.
+[37] normal | Has Image: False | Length: 35 | Text: أُمَثِّلُ مَجْمُوعَةَ الْأَلْوَانِ.
+[38] normal | Has Image: False | Length: 10 | Text: أُكَمِّلُ.
+[39] normal | Has Image: False | Length: 118 | Text: مَجْمُوعَةُ الصُّحُونِ ........................................ مَجْمُوعَةُ الْمَلَاعِقِ فِي مَجْمُوعَةِ الْأَلْوَانِ.
+[40] normal | Has Image: False | Length: 11 | Text: أَتَدَرَّبُ
+[41] normal | Has Image: False | Length: 21 | Text: أَتَامَّلُ الرُّسُومَ
+[42] normal | Has Image: False | Length: 2 | Text: 1.
+[43] normal | Has Image: False | Length: 2 | Text: 2.
+[44] normal | Has Image: False | Length: 15 | Text: الْمَجْمُوعَاتُ
+[45] normal | Has Image: False | Length: 0 | Text: 
+[46] Heading 2 | Has Image: False | Length: 6 | Text: Page 7
+[47] normal | Has Image: False | Length: 74 | Text: أُلَمِّـئُ الرَّسْمَ وَأَضَعُ الْعَلَامَةَ x فِي الْخَانَةِ الْمُنَاسِبَةِ
+[48] normal | Has Image: False | Length: 88 | Text: (أ) فِي مَجْمُوعَةِ الْأَغْذِيَةِ مُمَثَّلٌ مَجْمُوعَةُ الْغِلَالِ إِلَى مَجْمُوعَتَيْنِ
+[49] normal | Has Image: False | Length: 21 | Text: جَزَرٌ إِجَاصٌ خُبْزٌ
